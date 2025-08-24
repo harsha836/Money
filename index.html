@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to My Website</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>MONEY MONEY MONEY </h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#august" class="nav-link">August</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#september" class="nav-link">September</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#services" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Total Summary Section -->
+    <section id="total-summary" class="total-summary-section">
+        <div class="container">
+            <div class="total-summary-card">
+                <h2>📊 Total Summary</h2>
+                <div class="summary-grid">
+                    <div class="summary-item">
+                        <h3>August Total</h3>
+                        <p id="total-august">₹0</p>
+                    </div>
+                    <div class="summary-item">
+                        <h3>September Total</h3>
+                        <p id="total-september">₹0</p>
+                    </div>
+                    <div class="summary-item total">
+                        <h3>Grand Total</h3>
+                        <p id="grand-total">₹0</p>
+                    </div>
+                </div>
+                <div class="summary-actions">
+                    <button id="clear-all" class="clear-button">Clear All</button>
+                    <button id="export-data" class="export-button">Export Data</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Welcome to My Website</h1>
+                <p class="hero-description">Create something amazing with modern web design and responsive technology.</p>
+                <button class="cta-button">Get Started</button>
+            </div>
+            <div class="hero-image">
+                <img src="Indian currency.jpg" alt="Indian Currency" style="width: 100%; height: 100%; object-fit: cover; border-radius: 20px;">
+            </div>
+        </div>
+    </section>
+
+    <!-- August Dates Section -->
+    <section id="august" class="dates-section august-dates">
+        <div class="container">
+            <h2 class="section-title">August 2025</h2>
+            <div class="summary-section">
+                <div class="summary-card">
+                    <h3>Total Selected: <span id="august-total">₹0</span></h3>
+                    <p>Selected dates: <span id="august-count">0</span></p>
+                </div>
+            </div>
+            <div class="dates-grid">
+                <div class="date-card" data-date="2025-08-24">
+                    <div class="date-number">24</div>
+                    <div class="date-info">
+                        <h3>Saturday</h3>
+                        <p>August 24, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-24" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-24" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-24" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-24" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-08-24"></div>
+                </div>
+                <div class="date-card" data-date="2025-08-25">
+                    <div class="date-number">25</div>
+                    <div class="date-info">
+                        <h3>Sunday</h3>
+                        <p>August 25, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-25" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-25" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-25" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-25" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-08-25"></div>
+                </div>
+                <div class="date-card" data-date="2025-08-26">
+                    <div class="date-number">26</div>
+                    <div class="date-info">
+                        <h3>Monday</h3>
+                        <p>August 26, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-26" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-26" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-26" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-26" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-08-26"></div>
+                </div>
+                <div class="date-card" data-date="2025-08-27">
+                    <div class="date-number">27</div>
+                    <div class="date-info">
+                        <h3>Tuesday</h3>
+                        <p>August 27, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-27" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-27" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-27" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-27" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-08-27"></div>
+                </div>
+                <div class="date-card" data-date="2025-08-28">
+                    <div class="date-number">28</div>
+                    <div class="date-info">
+                        <h3>Wednesday</h3>
+                        <p>August 28, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-28" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-28" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-28" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-28" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-08-28"></div>
+                </div>
+                <div class="date-card" data-date="2025-08-29">
+                    <div class="date-number">29</div>
+                    <div class="date-info">
+                        <h3>Thursday</h3>
+                        <p>August 29, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-29" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-29" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-29" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-29" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-08-29"></div>
+                </div>
+                <div class="date-card" data-date="2025-08-30">
+                    <div class="date-number">30</div>
+                    <div class="date-info">
+                        <h3>Friday</h3>
+                        <p>August 30, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-30" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-30" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-30" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-30" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-08-30"></div>
+                </div>
+                <div class="date-card" data-date="2025-08-31">
+                    <div class="date-number">31</div>
+                    <div class="date-info">
+                        <h3>Saturday</h3>
+                        <p>August 31, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-31" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-31" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-31" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-08-31" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-08-31"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- September Dates Section -->
+    <section id="september" class="dates-section september-dates">
+        <div class="container">
+            <h2 class="section-title">September 2024</h2>
+            <div class="summary-section">
+                <div class="summary-card">
+                    <h3>Total Selected: <span id="september-total">₹0</span></h3>
+                    <p>Selected dates: <span id="september-count">0</span></p>
+                </div>
+            </div>
+            <div class="dates-grid">
+                <div class="date-card" data-date="2025-09-01">
+                    <div class="date-number">1</div>
+                    <div class="date-info">
+                        <h3>Sunday</h3>
+                        <p>September 1, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-01" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-01" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-01" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-01" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-01"></div>
+                </div>
+                <div class="date-card" data-date="2024-09-02">
+                    <div class="date-number">2</div>
+                    <div class="date-info">
+                        <h3>Monday</h3>
+                        <p>September 2, 2024</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2024-09-02" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2024-09-02" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2024-09-02" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2024-09-02" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2024-09-02"></div>
+                </div>
+                <div class="date-card" data-date="2024-09-03">
+                    <div class="date-number">3</div>
+                    <div class="date-info">
+                        <h3>Tuesday</h3>
+                        <p>September 3, 2024</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2024-09-03" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2024-09-03" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2024-09-03" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2024-09-03" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2024-09-03"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-04">
+                    <div class="date-number">4</div>
+                    <div class="date-info">
+                        <h3>Wednesday</h3>
+                        <p>September 4, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-04" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-04" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-04" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-04" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-04"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-05">
+                    <div class="date-number">5</div>
+                    <div class="date-info">
+                        <h3>Thursday</h3>
+                        <p>September 5, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-05" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-05" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-05" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-05" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-05"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-06">
+                    <div class="date-number">6</div>
+                    <div class="date-info">
+                        <h3>Friday</h3>
+                        <p>September 6, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-06" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-06" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-06" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-06" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-06"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-07">
+                    <div class="date-number">7</div>
+                    <div class="date-info">
+                        <h3>Saturday</h3>
+                        <p>September 7, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-07" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-07" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-07" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-07" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-07"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-08">
+                    <div class="date-number">8</div>
+                    <div class="date-info">
+                        <h3>Sunday</h3>
+                        <p>September 8, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-08" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-08" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-08" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-08" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-08"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-09">
+                    <div class="date-number">9</div>
+                    <div class="date-info">
+                        <h3>Monday</h3>
+                        <p>September 9, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-09" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-09" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-09" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-09" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-09"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-10">
+                    <div class="date-number">10</div>
+                    <div class="date-info">
+                        <h3>Tuesday</h3>
+                        <p>September 10, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-10" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-10" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-10" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-10" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-10"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-11">
+                    <div class="date-number">11</div>
+                    <div class="date-info">
+                        <h3>Wednesday</h3>
+                        <p>September 11, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-11" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-11" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-11" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-11" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-11"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-12">
+                    <div class="date-number">12</div>
+                    <div class="date-info">
+                        <h3>Thursday</h3>
+                        <p>September 12, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-12" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-12" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-12" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-12" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-12"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-13">
+                    <div class="date-number">13</div>
+                    <div class="date-info">
+                        <h3>Friday</h3>
+                        <p>September 13, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-13" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-13" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-13" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-13" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-13"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-14">
+                    <div class="date-number">14</div>
+                    <div class="date-info">
+                        <h3>Saturday</h3>
+                        <p>September 14, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-14" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-14" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-14" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-14" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-14"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-15">
+                    <div class="date-number">15</div>
+                    <div class="date-info">
+                        <h3>Sunday</h3>
+                        <p>September 15, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-15" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-15" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-15" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-15" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-15"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-16">
+                    <div class="date-number">16</div>
+                    <div class="date-info">
+                        <h3>Monday</h3>
+                        <p>September 16, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-16" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-16" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-16" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-16" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-16"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-17">
+                    <div class="date-number">17</div>
+                    <div class="date-info">
+                        <h3>Tuesday</h3>
+                        <p>September 17, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-17" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-17" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-17" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-17" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-17"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-18">
+                    <div class="date-number">18</div>
+                    <div class="date-info">
+                        <h3>Wednesday</h3>
+                        <p>September 18, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-18" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-18" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-18" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-18" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-18"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-19">
+                    <div class="date-number">19</div>
+                    <div class="date-info">
+                        <h3>Thursday</h3>
+                        <p>September 19, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-19" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-19" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-19" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-19" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-19"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-20">
+                    <div class="date-number">20</div>
+                    <div class="date-info">
+                        <h3>Friday</h3>
+                        <p>September 20, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-20" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-20" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-20" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-20" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-20"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-21">
+                    <div class="date-number">21</div>
+                    <div class="date-info">
+                        <h3>Saturday</h3>
+                        <p>September 21, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-21" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-21" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-21" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-21" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-21"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-22">
+                    <div class="date-number">22</div>
+                    <div class="date-info">
+                        <h3>Sunday</h3>
+                        <p>September 22, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-22" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-22" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-22" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-22" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-22"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-23">
+                    <div class="date-number">23</div>
+                    <div class="date-info">
+                        <h3>Monday</h3>
+                        <p>September 23, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-23" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-23" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-23" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-23" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-23"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-24">
+                    <div class="date-number">24</div>
+                    <div class="date-info">
+                        <h3>Tuesday</h3>
+                        <p>September 24, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-24" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-24" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-24" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-24" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-24"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-25">
+                    <div class="date-number">25</div>
+                    <div class="date-info">
+                        <h3>Wednesday</h3>
+                        <p>September 25, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-25" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-25" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-25" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-25" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-25"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-26">
+                    <div class="date-number">26</div>
+                    <div class="date-info">
+                        <h3>Thursday</h3>
+                        <p>September 26, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-26" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-26" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-26" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-26" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-26"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-27">
+                    <div class="date-number">27</div>
+                    <div class="date-info">
+                        <h3>Friday</h3>
+                        <p>September 27, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-27" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-27" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-27" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-27" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-27"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-28">
+                    <div class="date-number">28</div>
+                    <div class="date-info">
+                        <h3>Saturday</h3>
+                        <p>September 28, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-28" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-28" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-28" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-28" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-28"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-29">
+                    <div class="date-number">29</div>
+                    <div class="date-info">
+                        <h3>Sunday</h3>
+                        <p>September 29, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-29" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-29" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-29" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-29" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-29"></div>
+                </div>
+                <div class="date-card" data-date="2025-09-30">
+                    <div class="date-number">30</div>
+                    <div class="date-info">
+                        <h3>Monday</h3>
+                        <p>September 30, 2025</p>
+                    </div>
+                    <div class="amount-options">
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-30" value="2000">
+                            <span class="radio-custom">₹2000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-30" value="3000">
+                            <span class="radio-custom">₹3000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-30" value="4000">
+                            <span class="radio-custom">₹4000</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="amount-2025-09-30" value="5000">
+                            <span class="radio-custom">₹5000</span>
+                        </label>
+                    </div>
+                    <div class="selected-amount" id="amount-2025-09-30"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Set your mind first – if you can see 1 lakh clearly, you can earn it.
+
+                        Break the goal into smaller targets – daily or weekly earnings add up fast.
+                        
+                        Success comes from discipline, not just dreams.
+                        
+                        Every extra skill you learn is a step closer to your money goal.
+                        
+                        Don’t waste time; every hour can be converted into value and income.</p>
+                    <p>Challenges are signs that you are moving in the right direction.
+
+                        Small consistent efforts create big results – never underestimate them.
+                        
+                        Your focus today will decide your freedom tomorrow.
+                        
+                        Money respects patience, hard work, and smart planning.
+                        
+                        Remember: if others can earn lakhs, why not you? You just need to start..</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h3>100000</h3>
+                        <p>TARGET</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>2</h3>
+                        <p>HARSHA RANJITHA</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>5</h3>
+                        <p>JAI SRI RA</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Total Now Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Total Now</h2>
+            <div class="total-now-card">
+                <div class="total-amount">
+                    <h3 id="total-now-display">₹0</h3>
+                    <p>Auto-calculated from Date Selections</p>
+                </div>
+                <div class="add-amount-section">
+                    <h4>Add Extra Amount</h4>
+                    <div class="add-amount-inputs">
+                        <input type="number" id="add-amount-input" placeholder="Enter extra amount" min="0">
+                        <button id="add-amount-btn" class="add-amount-button">Add Extra</button>
+                        <button id="reset-total-btn" class="reset-total-button">Reset Extra</button>
+                    </div>
+                    <div class="new-total-display">
+                        <p>Total with Extra: <span id="new-total">₹0</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 HARSHA . All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
